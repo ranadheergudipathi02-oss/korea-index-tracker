@@ -744,6 +744,11 @@
   },
   {
    "isin": null,
+   "name": "유캐스트",
+   "symbol": "0175C0"
+  },
+  {
+   "isin": null,
    "name": "대림제지",
    "symbol": "017650"
   },
@@ -3764,11 +3769,6 @@
   },
   {
    "isin": null,
-   "name": "덕신이피씨",
-   "symbol": "090410"
-  },
-  {
-   "isin": null,
    "name": "제이스로보틱스",
    "symbol": "090470"
   },
@@ -4641,11 +4641,6 @@
    "isin": null,
    "name": "화신정공",
    "symbol": "126640"
-  },
-  {
-   "isin": null,
-   "name": "하이비젼시스템",
-   "symbol": "126700"
   },
   {
    "isin": null,
@@ -5554,7 +5549,7 @@
   },
   {
    "isin": null,
-   "name": "넥써쓰",
+   "name": "원",
    "symbol": "205500"
   },
   {
