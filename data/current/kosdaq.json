@@ -2539,11 +2539,6 @@
   },
   {
    "isin": null,
-   "name": "유진로봇",
-   "symbol": "056080"
-  },
-  {
-   "isin": null,
    "name": "시지메드텍",
    "symbol": "056090"
   },
@@ -3769,6 +3764,11 @@
   },
   {
    "isin": null,
+   "name": "덕신이피씨",
+   "symbol": "090410"
+  },
+  {
+   "isin": null,
    "name": "제이스로보틱스",
    "symbol": "090470"
   },
@@ -4644,6 +4644,11 @@
   },
   {
    "isin": null,
+   "name": "하이비젼시스템",
+   "symbol": "126700"
+  },
+  {
+   "isin": null,
    "name": "코칩",
    "symbol": "126730"
   },
@@ -4976,11 +4981,6 @@
    "isin": null,
    "name": "파수AI",
    "symbol": "150900"
-  },
-  {
-   "isin": null,
-   "name": "KG에코솔루션",
-   "symbol": "151860"
   },
   {
    "isin": null,
@@ -8756,11 +8756,6 @@
    "isin": null,
    "name": "엔알비",
    "symbol": "475230"
-  },
-  {
-   "isin": null,
-   "name": "하나33호스팩",
-   "symbol": "475250"
   },
   {
    "isin": null,
