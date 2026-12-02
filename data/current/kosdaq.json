@@ -2539,6 +2539,11 @@
   },
   {
    "isin": null,
+   "name": "유진로봇",
+   "symbol": "056080"
+  },
+  {
+   "isin": null,
    "name": "시지메드텍",
    "symbol": "056090"
   },
@@ -4981,6 +4986,11 @@
    "isin": null,
    "name": "파수AI",
    "symbol": "150900"
+  },
+  {
+   "isin": null,
+   "name": "KG에코솔루션",
+   "symbol": "151860"
   },
   {
    "isin": null,

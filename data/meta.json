@@ -1,29 +1,27 @@
 {
  "counts": {
-  "changed": 2,
+  "changed": 1,
   "error": 0,
   "guarded": 0,
   "initial": 0,
-  "unchanged": 2
+  "unchanged": 3
  },
- "detect_date": "2026-12-01",
- "duration_sec": 59.1,
- "finished_kst": "2026-12-01T16:40:59.801543+09:00",
- "last_run_kst": "2026-12-01T16:40:00.738926+09:00",
+ "detect_date": "2026-12-02",
+ "duration_sec": 56.9,
+ "finished_kst": "2026-12-02T16:40:58.151552+09:00",
+ "last_run_kst": "2026-12-02T16:40:01.208923+09:00",
  "results": {
   "kosdaq": {
    "added": 2,
-   "count": 1834,
-   "prev_count": 1835,
-   "removed": 3,
+   "count": 1836,
+   "prev_count": 1834,
+   "removed": 0,
    "status": "changed"
   },
   "kospi": {
-   "added": 3,
    "count": 2491,
-   "prev_count": 2488,
-   "removed": 0,
-   "status": "changed"
+   "prev_count": 2491,
+   "status": "unchanged"
   },
   "kospi-100": {
    "count": 100,
