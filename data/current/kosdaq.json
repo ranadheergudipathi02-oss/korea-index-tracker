@@ -919,6 +919,11 @@
   },
   {
    "isin": null,
+   "name": "신영스팩12호",
+   "symbol": "0231Y0"
+  },
+  {
+   "isin": null,
    "name": "유진기업",
    "symbol": "023410"
   },
@@ -3296,11 +3301,6 @@
    "isin": null,
    "name": "LS증권",
    "symbol": "078020"
-  },
-  {
-   "isin": null,
-   "name": "유비쿼스홀딩스",
-   "symbol": "078070"
   },
   {
    "isin": null,
@@ -7311,11 +7311,6 @@
    "isin": null,
    "name": "젝시믹스",
    "symbol": "337930"
-  },
-  {
-   "isin": null,
-   "name": "뷰노",
-   "symbol": "338220"
   },
   {
    "isin": null,
