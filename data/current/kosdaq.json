@@ -684,6 +684,11 @@
   },
   {
    "isin": null,
+   "name": "SGC E&C",
+   "symbol": "016250"
+  },
+  {
+   "isin": null,
    "name": "동원파츠",
    "symbol": "0162D0"
   },
@@ -966,11 +971,6 @@
    "isin": null,
    "name": "KB오토시스",
    "symbol": "024120"
-  },
-  {
-   "isin": null,
-   "name": "한일단조",
-   "symbol": "024740"
   },
   {
    "isin": null,
@@ -2056,6 +2056,11 @@
    "isin": null,
    "name": "우리로",
    "symbol": "046970"
+  },
+  {
+   "isin": null,
+   "name": "한빛소프트",
+   "symbol": "047080"
   },
   {
    "isin": null,
@@ -3366,6 +3371,11 @@
    "isin": null,
    "name": "제우스",
    "symbol": "079370"
+  },
+  {
+   "isin": null,
+   "name": "서산",
+   "symbol": "079650"
   },
   {
    "isin": null,
@@ -6564,11 +6574,6 @@
   },
   {
    "isin": null,
-   "name": "린드먼아시아",
-   "symbol": "277070"
-  },
-  {
-   "isin": null,
    "name": "인산가",
    "symbol": "277410"
   },
@@ -7404,11 +7409,6 @@
   },
   {
    "isin": null,
-   "name": "큐라티스",
-   "symbol": "348080"
-  },
-  {
-   "isin": null,
    "name": "고바이오랩",
    "symbol": "348150"
   },
@@ -7789,11 +7789,6 @@
   },
   {
    "isin": null,
-   "name": "마음AI",
-   "symbol": "377480"
-  },
-  {
-   "isin": null,
    "name": "필에너지",
    "symbol": "378340"
   },
@@ -7956,6 +7951,11 @@
    "isin": null,
    "name": "더블유씨피",
    "symbol": "393890"
+  },
+  {
+   "isin": null,
+   "name": "대진첨단소재",
+   "symbol": "393970"
   },
   {
    "isin": null,
