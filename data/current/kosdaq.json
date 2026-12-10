@@ -974,6 +974,11 @@
   },
   {
    "isin": null,
+   "name": "한일단조",
+   "symbol": "024740"
+  },
+  {
+   "isin": null,
    "name": "유성티엔에스",
    "symbol": "024800"
   },
@@ -6574,6 +6579,11 @@
   },
   {
    "isin": null,
+   "name": "린드먼아시아",
+   "symbol": "277070"
+  },
+  {
+   "isin": null,
    "name": "인산가",
    "symbol": "277410"
   },
@@ -7409,6 +7419,11 @@
   },
   {
    "isin": null,
+   "name": "큐라티스",
+   "symbol": "348080"
+  },
+  {
+   "isin": null,
    "name": "고바이오랩",
    "symbol": "348150"
   },
@@ -7786,6 +7801,11 @@
    "isin": null,
    "name": "큐에이드",
    "symbol": "377460"
+  },
+  {
+   "isin": null,
+   "name": "마음AI",
+   "symbol": "377480"
   },
   {
    "isin": null,

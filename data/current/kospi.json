@@ -8999,11 +8999,6 @@
   },
   {
    "isin": null,
-   "name": "KODEX 로봇액티브",
-   "symbol": "445290"
-  },
-  {
-   "isin": null,
    "name": "BNK 주주가치액티브",
    "symbol": "445690"
   },
@@ -9826,11 +9821,6 @@
    "isin": null,
    "name": "HK 종합채권(AA-이상)액티브",
    "symbol": "472920"
-  },
-  {
-   "isin": null,
-   "name": "KODEX 26-12 회사채(AA-이상)액티브",
-   "symbol": "473290"
   },
   {
    "isin": null,
