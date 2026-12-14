@@ -374,6 +374,11 @@
   },
   {
    "isin": null,
+   "name": "엔키화이트햇",
+   "symbol": "0091L0"
+  },
+  {
+   "isin": null,
    "name": "신영스팩11호",
    "symbol": "0091W0"
   },
@@ -911,6 +916,11 @@
    "isin": null,
    "name": "아이엠스팩1호",
    "symbol": "0222E0"
+  },
+  {
+   "isin": null,
+   "name": "우리투자제1호스팩",
+   "symbol": "0227D0"
   },
   {
    "isin": null,
@@ -2469,7 +2479,7 @@
   },
   {
    "isin": null,
-   "name": "메디콕스",
+   "name": "중앙오션",
    "symbol": "054180"
   },
   {
@@ -6419,7 +6429,7 @@
   },
   {
    "isin": null,
-   "name": "케어랩스",
+   "name": "원익에이치앤엑스",
    "symbol": "263700"
   },
   {

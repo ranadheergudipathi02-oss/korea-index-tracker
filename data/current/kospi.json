@@ -564,11 +564,6 @@
   },
   {
    "isin": null,
-   "name": "동양2우B",
-   "symbol": "001527"
-  },
-  {
-   "isin": null,
    "name": "DI동일",
    "symbol": "001530"
   },
@@ -2901,11 +2896,6 @@
    "isin": null,
    "name": "TIGER 미국AI전력SMR",
    "symbol": "0123G0"
-  },
-  {
-   "isin": null,
-   "name": "HANARO 26-12 은행채(AA+이상)액티브",
-   "symbol": "0123S0"
   },
   {
    "isin": null,
@@ -8996,6 +8986,11 @@
    "isin": null,
    "name": "KODEX 친환경조선해운액티브",
    "symbol": "445150"
+  },
+  {
+   "isin": null,
+   "name": "KODEX 로봇액티브",
+   "symbol": "445290"
   },
   {
    "isin": null,

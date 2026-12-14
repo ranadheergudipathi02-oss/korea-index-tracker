@@ -84,6 +84,11 @@
   },
   {
    "isin": null,
+   "name": "LS",
+   "symbol": "006260"
+  },
+  {
+   "isin": null,
    "name": "삼성SDI",
    "symbol": "006400"
   },
@@ -91,6 +96,11 @@
    "isin": null,
    "name": "미래에셋증권",
    "symbol": "006800"
+  },
+  {
+   "isin": null,
+   "name": "이수페타시스",
+   "symbol": "007660"
   },
   {
    "isin": null,
@@ -131,11 +141,6 @@
    "isin": null,
    "name": "LG이노텍",
    "symbol": "011070"
-  },
-  {
-   "isin": null,
-   "name": "롯데케미칼",
-   "symbol": "011170"
   },
   {
    "isin": null,
@@ -289,6 +294,11 @@
   },
   {
    "isin": null,
+   "name": "대우건설",
+   "symbol": "047040"
+  },
+  {
+   "isin": null,
    "name": "포스코인터내셔널",
    "symbol": "047050"
   },
@@ -439,11 +449,6 @@
   },
   {
    "isin": null,
-   "name": "SK바이오사이언스",
-   "symbol": "302440"
-  },
-  {
-   "isin": null,
    "name": "현대오토에버",
    "symbol": "307950"
   },
@@ -491,11 +496,6 @@
    "isin": null,
    "name": "HD현대마린솔루션",
    "symbol": "443060"
-  },
-  {
-   "isin": null,
-   "name": "에코프로머티",
-   "symbol": "450080"
   },
   {
    "isin": null,

@@ -39,13 +39,13 @@
   },
   {
    "isin": null,
-   "name": "SK하이닉스",
-   "symbol": "000660"
+   "name": "가온전선",
+   "symbol": "000500"
   },
   {
    "isin": null,
-   "name": "영풍",
-   "symbol": "000670"
+   "name": "SK하이닉스",
+   "symbol": "000660"
   },
   {
    "isin": null,
@@ -89,18 +89,13 @@
   },
   {
    "isin": null,
-   "name": "대상",
-   "symbol": "001680"
+   "name": "SK네트웍스",
+   "symbol": "001740"
   },
   {
    "isin": null,
    "name": "오리온홀딩스",
    "symbol": "001800"
-  },
-  {
-   "isin": null,
-   "name": "아세아",
-   "symbol": "002030"
   },
   {
    "isin": null,
@@ -116,6 +111,11 @@
    "isin": null,
    "name": "미원상사",
    "symbol": "002840"
+  },
+  {
+   "isin": null,
+   "name": "한국쉘석유",
+   "symbol": "002960"
   },
   {
    "isin": null,
@@ -174,6 +174,11 @@
   },
   {
    "isin": null,
+   "name": "효성",
+   "symbol": "004800"
+  },
+  {
+   "isin": null,
    "name": "롯데지주",
    "symbol": "004990"
   },
@@ -189,8 +194,8 @@
   },
   {
    "isin": null,
-   "name": "코스모화학",
-   "symbol": "005420"
+   "name": "현대지에프홀딩스",
+   "symbol": "005440"
   },
   {
    "isin": null,
@@ -224,6 +229,11 @@
   },
   {
    "isin": null,
+   "name": "삼아알미늄",
+   "symbol": "006110"
+  },
+  {
+   "isin": null,
    "name": "LS",
    "symbol": "006260"
   },
@@ -236,11 +246,6 @@
    "isin": null,
    "name": "삼성SDI",
    "symbol": "006400"
-  },
-  {
-   "isin": null,
-   "name": "대한유화",
-   "symbol": "006650"
   },
   {
    "isin": null,
@@ -269,11 +274,6 @@
   },
   {
    "isin": null,
-   "name": "율촌화학",
-   "symbol": "008730"
-  },
-  {
-   "isin": null,
    "name": "호텔신라",
    "symbol": "008770"
   },
@@ -286,11 +286,6 @@
    "isin": null,
    "name": "삼성전기",
    "symbol": "009150"
-  },
-  {
-   "isin": null,
-   "name": "한샘",
-   "symbol": "009240"
   },
   {
    "isin": null,
@@ -439,11 +434,6 @@
   },
   {
    "isin": null,
-   "name": "한화머시너리앤서비스홀딩스",
-   "symbol": "0220W0"
-  },
-  {
-   "isin": null,
    "name": "포스코DX",
    "symbol": "022100"
   },
@@ -491,6 +481,11 @@
    "isin": null,
    "name": "KT",
    "symbol": "030200"
+  },
+  {
+   "isin": null,
+   "name": "서울보증보험",
+   "symbol": "031210"
   },
   {
    "isin": null,
@@ -639,11 +634,6 @@
   },
   {
    "isin": null,
-   "name": "TKG휴켐스",
-   "symbol": "069260"
-  },
-  {
-   "isin": null,
    "name": "대웅제약",
    "symbol": "069620"
   },
@@ -656,11 +646,6 @@
    "isin": null,
    "name": "한국금융지주",
    "symbol": "071050"
-  },
-  {
-   "isin": null,
-   "name": "지역난방공사",
-   "symbol": "071320"
   },
   {
    "isin": null,
@@ -734,6 +719,11 @@
   },
   {
    "isin": null,
+   "name": "일진전기",
+   "symbol": "103590"
+  },
+  {
+   "isin": null,
    "name": "KB금융",
    "symbol": "105560"
   },
@@ -796,6 +786,11 @@
    "isin": null,
    "name": "JB금융지주",
    "symbol": "175330"
+  },
+  {
+   "isin": null,
+   "name": "PI첨단소재",
+   "symbol": "178920"
   },
   {
    "isin": null,
@@ -944,13 +939,18 @@
   },
   {
    "isin": null,
+   "name": "두산퓨얼셀",
+   "symbol": "336260"
+  },
+  {
+   "isin": null,
    "name": "하이브",
    "symbol": "352820"
   },
   {
    "isin": null,
-   "name": "SK아이이테크놀로지",
-   "symbol": "361610"
+   "name": "대덕전자",
+   "symbol": "353200"
   },
   {
    "isin": null,
@@ -991,11 +991,6 @@
    "isin": null,
    "name": "두산로보틱스",
    "symbol": "454910"
-  },
-  {
-   "isin": null,
-   "name": "OCI",
-   "symbol": "456040"
   },
   {
    "isin": null,
