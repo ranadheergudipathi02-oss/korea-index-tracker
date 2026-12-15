@@ -1,43 +1,37 @@
 {
  "counts": {
-  "changed": 4,
+  "changed": 1,
   "error": 0,
   "guarded": 0,
   "initial": 0,
-  "unchanged": 0
+  "unchanged": 3
  },
- "detect_date": "2026-12-14",
- "duration_sec": 57.4,
- "finished_kst": "2026-12-14T16:40:59.476834+09:00",
- "last_run_kst": "2026-12-14T16:40:02.088089+09:00",
+ "detect_date": "2026-12-15",
+ "duration_sec": 57.5,
+ "finished_kst": "2026-12-15T16:40:59.100952+09:00",
+ "last_run_kst": "2026-12-15T16:40:01.563914+09:00",
  "results": {
   "kosdaq": {
-   "added": 2,
    "count": 1837,
-   "prev_count": 1835,
-   "removed": 0,
-   "status": "changed"
+   "prev_count": 1837,
+   "status": "unchanged"
   },
   "kospi": {
-   "added": 1,
-   "count": 2491,
-   "prev_count": 2492,
-   "removed": 2,
+   "added": 4,
+   "count": 2494,
+   "prev_count": 2491,
+   "removed": 1,
    "status": "changed"
   },
   "kospi-100": {
-   "added": 3,
    "count": 100,
    "prev_count": 100,
-   "removed": 3,
-   "status": "changed"
+   "status": "unchanged"
   },
   "kospi-200": {
-   "added": 11,
    "count": 200,
-   "prev_count": 201,
-   "removed": 12,
-   "status": "changed"
+   "prev_count": 200,
+   "status": "unchanged"
   }
  },
  "source": "naver_finance",
