@@ -764,6 +764,11 @@
   },
   {
    "isin": null,
+   "name": "고려제강",
+   "symbol": "002240"
+  },
+  {
+   "isin": null,
    "name": "SOL 국제금커버드콜액티브",
    "symbol": "0022T0"
   },
@@ -11331,6 +11336,16 @@
    "isin": null,
    "name": "삼성 인버스 구리 선물 ETN",
    "symbol": "530156"
+  },
+  {
+   "isin": null,
+   "name": "삼성 레버리지 항셍테크 ETN(H) C",
+   "symbol": "530157"
+  },
+  {
+   "isin": null,
+   "name": "삼성 인버스 2X 항셍테크 ETN(H) C",
+   "symbol": "530158"
   },
   {
    "isin": null,

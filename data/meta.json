@@ -6,10 +6,10 @@
   "initial": 0,
   "unchanged": 3
  },
- "detect_date": "2026-12-15",
- "duration_sec": 57.5,
- "finished_kst": "2026-12-15T16:40:59.100952+09:00",
- "last_run_kst": "2026-12-15T16:40:01.563914+09:00",
+ "detect_date": "2026-12-16",
+ "duration_sec": 58.2,
+ "finished_kst": "2026-12-16T16:40:58.814242+09:00",
+ "last_run_kst": "2026-12-16T16:40:00.623459+09:00",
  "results": {
   "kosdaq": {
    "count": 1837,
@@ -17,10 +17,10 @@
    "status": "unchanged"
   },
   "kospi": {
-   "added": 4,
-   "count": 2494,
-   "prev_count": 2491,
-   "removed": 1,
+   "added": 3,
+   "count": 2497,
+   "prev_count": 2494,
+   "removed": 0,
    "status": "changed"
   },
   "kospi-100": {
